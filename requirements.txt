@@ -1,0 +1,4 @@
+
+# AI Linux Log Analyzer
+# Python standard library dependencies only.
+# Ollama must be installed separately.
